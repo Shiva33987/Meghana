@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" fill="none">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="240" y2="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#EFF7FC"/>
+      <stop offset="100%" stop-color="#CBD5E1"/>
+    </linearGradient>
+  </defs>
+  <rect width="240" height="240" fill="url(#bg2)"/>
+  <path d="M24 240C28 184 68 164 120 164C172 164 212 184 216 240H24Z" fill="#FFFFFF"/>
+  <path d="M95 166L120 218L145 166H95Z" fill="#0B3C68"/>
+  <path d="M95 166L78 198L105 232L120 218L95 166Z" fill="#F1F5F9"/>
+  <path d="M145 166L162 198L135 232L120 218L145 166Z" fill="#F1F5F9"/>
+  <rect x="103" y="132" width="34" height="38" rx="14" fill="#D49573"/>
+  <ellipse cx="120" cy="98" rx="41" ry="49" fill="#DFA280"/>
+  <path d="M78 88C80 54 98 40 120 40C142 40 160 54 162 88C152 68 136 62 120 62C104 62 88 68 78 88Z" fill="#0F172A"/>
+  <!-- Glasses -->
+  <rect x="88" y="86" width="26" height="18" rx="5" stroke="#1E293B" stroke-width="3"/>
+  <rect x="126" y="86" width="26" height="18" rx="5" stroke="#1E293B" stroke-width="3"/>
+  <line x1="114" y1="95" x2="126" y2="95" stroke="#1E293B" stroke-width="3"/>
+  <circle cx="101" cy="95" r="3.5" fill="#0F172A"/>
+  <circle cx="139" cy="95" r="3.5" fill="#0F172A"/>
+  <path d="M108 122C115 127 125 127 132 122" stroke="#7C2D12" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M84 166C78 195 90 216 120 216C150 216 162 195 156 166" stroke="#C82032" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="120" cy="218" r="9" fill="#E2E8F0" stroke="#475569" stroke-width="3"/>
+</svg>
+

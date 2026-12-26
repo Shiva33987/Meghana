@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" fill="none">
+  <defs>
+    <linearGradient id="bg4" x1="0" y1="0" x2="240" y2="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FDF2F3"/>
+      <stop offset="100%" stop-color="#E2E8F0"/>
+    </linearGradient>
+  </defs>
+  <rect width="240" height="240" fill="url(#bg4)"/>
+  <!-- Hair Back -->
+  <path d="M68 100C66 56 90 36 120 36C150 36 174 56 172 100L178 164H62L68 100Z" fill="#1E293B"/>
+  <!-- Lab Coat -->
+  <path d="M24 240C28 184 68 164 120 164C172 164 212 184 216 240H24Z" fill="#FFFFFF"/>
+  <path d="M95 166L120 214L145 166H95Z" fill="#0072BC"/>
+  <rect x="104" y="132" width="32" height="36" rx="14" fill="#DFA280"/>
+  <ellipse cx="120" cy="98" rx="39" ry="46" fill="#E8AE8D"/>
+  <!-- Hair Bangs -->
+  <path d="M81 88C88 64 104 54 124 54C144 54 156 66 159 88C146 72 132 68 118 70C102 72 90 78 81 88Z" fill="#1E293B"/>
+  <circle cx="105" cy="97" r="3.8" fill="#0F172A"/>
+  <circle cx="135" cy="97" r="3.8" fill="#0F172A"/>
+  <path d="M108 121C115 127 125 127 132 121" stroke="#9F1239" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M84 166C78 195 90 216 120 216C150 216 162 195 156 166" stroke="#334155" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="120" cy="218" r="9" fill="#E2E8F0" stroke="#334155" stroke-width="3"/>
+</svg>
+
